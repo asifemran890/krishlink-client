@@ -47,27 +47,10 @@ const AddCrop = () => {
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-10">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-            <svg
-              className="w-8 h-8 text-primary"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-              />
-            </svg>
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold mb-3 bg-linear-to-r from-primary to-secondary bg-clip-text text-transparent">
+          <h1 className="text-4xl md:text-5xl font-bold mb-3   ">
             Add New Crop
           </h1>
-          <p className="text-base-content/70 text-lg max-w-2xl mx-auto">
-            List your crop and connect with potential buyers across the region
-          </p>
+          
         </div>
 
         {/* Form Card */}
@@ -76,27 +59,11 @@ const AddCrop = () => {
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
               {/* Basic Information Section */}
               <div>
-                <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-primary"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  Basic Information
-                </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                   <div className="form-control">
                     <label className="label">
                       <span className="label-text font-medium text-base">
-                        Crop Name <span className="text-error">*</span>
+                        Crop Name
                       </span>
                     </label>
                     <input
@@ -121,7 +88,7 @@ const AddCrop = () => {
                   <div className="form-control">
                     <label className="label">
                       <span className="label-text font-medium text-base">
-                        Type <span className="text-error">*</span>
+                        Type
                       </span>
                     </label>
                     <select
@@ -133,11 +100,11 @@ const AddCrop = () => {
                       })}
                     >
                       <option value="">Select type</option>
-                      <option value="Vegetable">🥬 Vegetable</option>
-                      <option value="Fruit">🍎 Fruit</option>
-                      <option value="Grain">🌾 Grain</option>
-                      <option value="Cash Crop">💰 Cash Crop</option>
-                      <option value="Other">📦 Other</option>
+                      <option value="Vegetable"> Vegetable</option>
+                      <option value="Fruit"> Fruit</option>
+                      <option value="Grain"> Grain</option>
+                      <option value="Cash Crop"> Cash Crop</option>
+                      <option value="Other"> Other</option>
                     </select>
                     {errors.type && (
                       <label className="label">
@@ -153,27 +120,11 @@ const AddCrop = () => {
               {/* Pricing & Quantity Section */}
               <div className="divider"></div>
               <div>
-                <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-primary"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  Pricing & Quantity
-                </h2>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                   <div className="form-control">
                     <label className="label">
                       <span className="label-text font-medium text-base">
-                        Price per Unit <span className="text-error">*</span>
+                        Price per Unit
                       </span>
                     </label>
                     <label className="input-group">
@@ -206,7 +157,7 @@ const AddCrop = () => {
                   <div className="form-control">
                     <label className="label">
                       <span className="label-text font-medium text-base">
-                        Unit <span className="text-error">*</span>
+                        Unit
                       </span>
                     </label>
                     <select
@@ -236,7 +187,7 @@ const AddCrop = () => {
                   <div className="form-control">
                     <label className="label">
                       <span className="label-text font-medium text-base">
-                        Available Quantity <span className="text-error">*</span>
+                        Available Quantity
                       </span>
                     </label>
                     <input
@@ -269,25 +220,6 @@ const AddCrop = () => {
               <div className="divider"></div>
               <div>
                 <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-primary"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                    />
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                    />
-                  </svg>
                   Location
                 </h2>
                 <div className="form-control">
@@ -315,19 +247,6 @@ const AddCrop = () => {
               <div className="divider"></div>
               <div>
                 <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-primary"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
-                    />
-                  </svg>
                   Crop Image
                 </h2>
                 <div className="form-control">
@@ -346,40 +265,15 @@ const AddCrop = () => {
                       },
                     })}
                   />
-                  {errors.image && (
-                    <label className="label">
-                      <span className="label-text-alt text-error">
-                        {errors.image.message}
-                      </span>
-                    </label>
-                  )}
-                  <label className="label">
-                    <span className="label-text-alt text-base-content/60 wrap-break-word">
-                      💡 Use direct image URL from ImgBB (e.g.,
-                      https://i.ibb.co/xxxxx/image.jpg). The URL should end with
-                      .jpg, .png, .gif, etc.
-                    </span>
-                  </label>
+                  
+                  
                 </div>
               </div>
 
               {/* Description Section */}
-              <div className="divider"></div>
+  
               <div>
                 <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-primary"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-                    />
-                  </svg>
                   Description
                 </h2>
                 <div className="form-control">
@@ -459,29 +353,6 @@ const AddCrop = () => {
                 </button>
               </div>
             </form>
-          </div>
-        </div>
-
-        {/* Footer Info */}
-        <div className="mt-8 text-center">
-          <div className="inline-flex items-center gap-2 bg-base-100 px-6 py-3 rounded-full shadow-lg border border-base-300">
-            <svg
-              className="w-5 h-5 text-info"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-              />
-            </svg>
-            <p className="text-sm text-base-content/70">
-              Your crop will be visible to all users. Ensure all information is
-              accurate.
-            </p>
           </div>
         </div>
       </div>
