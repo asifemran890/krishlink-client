@@ -36,7 +36,7 @@ const Navbar = () => {
   // ];
 
   return (
-    <div className="navbar bg-base-100/95 shadow-lg sticky top-0 z-50 backdrop-blur-md border-b border-base-200">
+    <div className="navbar bg-base-100/95 shadow-lg sticky top-0 z-50  ">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -57,7 +57,7 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-100 mt-3 w-52 p-2 shadow-xl border border-base-200"
+            className="menu menu-sm dropdown-content  rounded-box z-100 mt-3 w-52 p-2 shadow-xl "
           >
             {navLinks.map((link) => (
               <li key={link.path}>
@@ -94,7 +94,7 @@ const Navbar = () => {
                 to={link.path}
                 className={({ isActive }) =>
                   isActive
-                    ? "active font-semibold bg-linear-to-r from-green-500/20 to-emerald-500/20 text-primary border border-primary/20"
+                    ? "active font-semibold bg-emerald-400"
                     : "hover:bg-base-200 transition-all"
                 }
               >

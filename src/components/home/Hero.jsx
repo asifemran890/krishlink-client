@@ -11,42 +11,38 @@ const Hero = () => {
     {
       id: 1,
       image:
-        "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1920&q=80",
-      title: "Connect with Fellow Farmers",
-      description:
-        "Join a thriving community of farmers sharing knowledge, crops, and opportunities across the region.",
+        "https://www.1stfruits.co.za/wp/wp-content/uploads/2022/09/HomeSlide001.jpg",
+      title: "Apple fruit. ",
+
+      description: "An apple is the round, edible fruit of an apple tree. ",
       cta: "Get Started",
       link: "/register",
     },
     {
       id: 2,
-      image:
-        "https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=1920&q=80",
-      title: "Share Your Harvest",
-      description:
-        "List your crops and reach buyers directly. Build sustainable partnerships with local farmers and markets.",
+      image: "https://wallpapercave.com/wp/wp2758579.jpg",
+      title: " Fruit Trees",
+      description: "Fruits are the means by which flowering plants .",
       cta: "Add Your Crop",
-      link: "/add-crop",
+      link: "/AddCrops",
     },
     {
       id: 3,
       image:
-        "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1920&q=80",
+        "https://www.epicgardening.com/wp-content/uploads/2025/01/Close-up-lychee-trees-1536x864.jpg",
       title: "Discover Quality Produce",
-      description:
-        "Browse fresh crops from verified farmers. Find exactly what you need for your farm or business.",
+      description: "Browse fresh crops from verified farmers.",
       cta: "Browse Crops",
-      link: "/all-crops",
+      link: "/AllCrops",
     },
     {
       id: 4,
       image:
-        "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1920&q=80",
+        "https://www.naplesgarden.org/wp-content/uploads/2023/07/mango-1.jpg",
       title: "Grow Together",
-      description:
-        "Access expert farming advice, weather updates, and market prices. Empowering farmers for a better tomorrow.",
+      description: "Access expert farming advice, weather updates.",
       cta: "Learn More",
-      link: "/all-crops",
+      link: "/AllCrops",
     },
   ];
 
@@ -70,43 +66,15 @@ const Hero = () => {
       >
         {slides.map((slide) => (
           <SwiperSlide key={slide.id}>
-            <div className="relative h-[500px] md:h-[600px] lg:h-[700px]">
+            <div className="relative h-[400px] md:h-[450px] lg:h-[550px]">
               <div
                 className="absolute inset-0 bg-cover bg-center"
                 style={{ backgroundImage: `url(${slide.image})` }}
               >
-                <div className="absolute inset-0 bg-black/50"></div>
+                <div className="absolute inset-0 "></div>
               </div>
 
-              <div className="relative h-full flex items-center justify-center px-4">
-                <div className="max-w-4xl mx-auto text-center text-white">
-                  <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 animate-fade-in">
-                    {slide.title}
-                  </h1>
-                  <p className="text-lg md:text-xl lg:text-2xl mb-8 max-w-2xl mx-auto animate-fade-in-delay">
-                    {slide.description}
-                  </p>
-                  <Link
-                    to={slide.link}
-                    className="btn btn-primary btn-lg gap-2 animate-fade-in-delay-2"
-                  >
-                    {slide.cta}
-                    <svg
-                      className="w-5 h-5"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M13 7l5 5m0 0l-5 5m5-5H6"
-                      />
-                    </svg>
-                  </Link>
-                </div>
-              </div>
+              
             </div>
           </SwiperSlide>
         ))}
