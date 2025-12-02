@@ -162,72 +162,7 @@ const Features = () => {
         ))}
       </div>
 
-      <div className="mt-16 text-center">
-        <div className="stats stats-vertical lg:stats-horizontal shadow-xl bg-base-100">
-          <div className="stat">
-            <div className="stat-figure text-primary">
-              <svg
-                className="w-8 h-8"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
-                />
-              </svg>
-            </div>
-            <div className="stat-title">Active Farmers</div>
-            <div className="stat-value text-primary">10K+</div>
-            <div className="stat-desc">Growing community</div>
-          </div>
-
-          <div className="stat">
-            <div className="stat-figure text-secondary">
-              <svg
-                className="w-8 h-8"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"
-                />
-              </svg>
-            </div>
-            <div className="stat-title">Crops Listed</div>
-            <div className="stat-value text-secondary">50K+</div>
-            <div className="stat-desc">Fresh produce daily</div>
-          </div>
-
-          <div className="stat">
-            <div className="stat-figure text-accent">
-              <svg
-                className="w-8 h-8"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
-            </div>
-            <div className="stat-title">Successful Deals</div>
-            <div className="stat-value text-accent">25K+</div>
-            <div className="stat-desc">Transactions completed</div>
-          </div>
-        </div>
-      </div>
+     
 
       <style jsx>{`
         @keyframes slideInUp {

@@ -27,10 +27,6 @@ const Home = () => {
         <LatestCrops />
       </section>
 
-      <section className="bg-base-200">
-        <Testimonials />
-      </section>
-
       <section className="bg-base-100">
         <AgroNews />
       </section>

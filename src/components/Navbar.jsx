@@ -30,10 +30,10 @@ const Navbar = () => {
         { path: "/all-crops", label: "All Crops" },
       ];
 
-  const authLinks = [
-    { path: "/login", label: "Login" },
-    { path: "/register", label: "Register" },
-  ];
+  // const authLinks = [
+  //   { path: "/login", label: "Login" },
+  //   { path: "/register", label: "Register" },
+  // ];
 
   return (
     <div className="navbar bg-base-100/95 shadow-lg sticky top-0 z-50 backdrop-blur-md border-b border-base-200">
@@ -80,7 +80,7 @@ const Navbar = () => {
           className="btn btn-ghost text-xl flex items-center gap-2 hover:bg-transparent"
         >
           <img src={logo} alt="KrishiLink" className="h-8 w-8" />
-          <span className="font-bold bg-linear-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+          <span className="font-bold">
             KrishiLink
           </span>
         </Link>
